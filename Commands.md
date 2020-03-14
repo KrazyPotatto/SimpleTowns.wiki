@@ -1,0 +1,20 @@
+In SimpleTowns, there is multiple commands, all prefixed by **/t**
+
+## Commands for all players
+* /t create [Town Name]  -  Create a town with the name passed in argument (you CANNOT change a town name)
+* /t list  -  List all towns
+* /t join [Town Name]  -  Join a town, you need to be invited first
+* /t tp {Town}  -  Teleport to a town's spawn
+
+## Commands for town admins
+* /t claim {Town Name}  -  Claim chunk, protect them from fire, explosion, and non-member altering the terrain
+* /t unclaim  -  Unclaim chunk, remove the above protection
+* /t invite [Town Name] [Player]  -  Invite a player to join your town
+* /t settp {Town Name}  -  Define a town's spawn
+
+## Commands for town owners
+* /t promote [Player]  -  Promote a member of your town to admin
+* /t demote [Player]  -  Demote an admin of your town to member
+* /t kick [Player]  -  Kick a member or admin of your town
+
+In which, [Required Arguments] {Not-Required Argument (if you own a town)}
