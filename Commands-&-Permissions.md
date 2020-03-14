@@ -1,5 +1,7 @@
 In SimpleTowns, there is multiple commands, all prefixed by **/t**
 
+There is no permissions defined yet
+
 ## Commands for all players
 * /t create [Town Name]  -  Create a town with the name passed in argument (you CANNOT change a town name)
 * /t list  -  List all towns
