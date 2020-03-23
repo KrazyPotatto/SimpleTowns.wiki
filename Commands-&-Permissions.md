@@ -27,5 +27,5 @@ In which, [Required Arguments] {Not-Required Argument (if you own a town)}
 ## Commands for server admin
 * /ignoreclaims or /ic  - Allow a player to bypass all claim protection. Act like a toggle
 * /townadmin or /ta
-** kick [Player] [Town]  -  Allow admin to kick anyone from any town.
-** unclaim  -  Allow admin to unclaim any chunk
+  * kick [Player] [Town]  -  Allow admin to kick anyone from any town.
+  * unclaim  -  Allow admin to unclaim any chunk
